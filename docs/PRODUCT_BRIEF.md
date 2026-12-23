@@ -15,7 +15,7 @@ Pinned packages:
 - Home, live captions, and settings, with Sinhala labels and large controls.
 - Device recognition when the phone returns a locale whose language subtag is `si` (`si`, `si_LK`, or `si-LK`). English is not used in its place.
 - Offline Whisper with the multilingual tiny catalog model, language code `si`, after the user downloads it from Settings.
-- Font size 24–48 (default 30), light or dark theme, and high contrast. Those choices, and the selected mode, are saved on the phone.
+- Font size 24–72 (default 48), light or dark theme, and high contrast. Those choices, and the selected mode and Whisper model, are saved on the phone.
 - Stop keeps confirmed captions in memory and releases the microphone. Leaving the app while it is listening also stops the session. Opening the app does not start the microphone.
 
 ## What it does not do

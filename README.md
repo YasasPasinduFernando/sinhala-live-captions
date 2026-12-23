@@ -42,15 +42,17 @@ The initial working prototype was built in one sleepless night using freely avai
 
 ---
 
-## Screenshots
+## Showcase & Screenshots
 
-> Authentic device screenshots will be added to [`docs/screenshots/`](docs/screenshots/) once captured from physical Android hardware. No synthetic or mockup screenshots are included.
+<div align="center">
 
-<!-- Planned gallery layout once authentic screenshots are placed in docs/screenshots/:
-| Home & Mode Selection | Live Sinhala Captions | Settings & Contrast | Offline Whisper Models |
-| :---: | :---: | :---: | :---: |
-| ![Home](docs/screenshots/home.png) | ![Captions](docs/screenshots/captions.png) | ![Settings](docs/screenshots/settings.png) | ![Models](docs/screenshots/models.png) |
--->
+| Overview & Modes | Live Sinhala Captions | Offline Whisper AI |
+| :---: | :---: | :---: |
+| <img src="docs/showcase/01-Sinhala-Live-Captions-Cover.png" alt="Sinhala Live Captions overview showcasing Recognition modes, Live Sinhala captions, and Offline Whisper screens" width="280" /> | <img src="docs/showcase/02-Live-Sinhala-Transcription.png" alt="Live Sinhala Captions screen showing large readable Sinhala transcription text" width="280" /> | <img src="docs/showcase/03-Offline-Whisper-AI.png" alt="Settings screen showing Device mode and Offline Whisper tiny (74.1 MB) and base (141.1 MB) models" width="280" /> |
+
+</div>
+
+> Showcase graphics built from authentic application screenshots and the official app icon. They illustrate the interface and modes only and do not constitute formal physical-device benchmark verification of the `v1.0.0` release APK.
 
 ---
 
@@ -147,7 +149,8 @@ sinhala-live-captions/
 │   ├── PHASE_STATUS.md                       # Implementation status & pending device checks
 │   ├── PRODUCT_BRIEF.md                      # Scope & non-goals
 │   ├── ROADMAP.md                            # Completed milestones & next steps
-│   └── TEST_PLAN.md                          # Automated coverage & physical phone checklist
+│   ├── TEST_PLAN.md                          # Automated coverage & physical phone checklist
+│   └── showcase/                             # Authentic showcase graphics for README
 ├── lib/
 │   ├── main.dart                             # Production dependency wiring
 │   ├── app/                                  # MaterialApp, lifecycle stop-on-background, themes
